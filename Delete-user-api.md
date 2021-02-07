@@ -1,4 +1,4 @@
-# Delete user
+# Supprimer un utilisateur
 
 Supprimer l'utilisateur correspondant au nom passé en paramètre
 
