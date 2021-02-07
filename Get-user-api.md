@@ -1,6 +1,6 @@
 # Get user
 
-Should get user matches with username
+Retourne l'utilisateur correspondant au nom d'utilisateur passé en paramètre
 
 **Url** : `/user/:username`
 
