@@ -1,4 +1,4 @@
-# Update user api
+# Modifier un utilisateur
 
 Modifier l'utilisateur correspondant au nom passé en paramètre
 
