@@ -1,4 +1,4 @@
-# Get user
+# Afficher un utilisateur
 
 Retourne l'utilisateur correspondant au nom d'utilisateur passé en paramètre
 
