@@ -22,3 +22,9 @@ Modifier l'utilisateur correspondant au nom passé en paramètre
 **Code** : `200 OK`
 
 **Content** : `{}`
+
+***
+
+**Code** : `404 NOT FOUND`
+
+**Content** : `{}`
